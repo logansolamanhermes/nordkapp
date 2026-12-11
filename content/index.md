@@ -78,6 +78,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v2.0** — Deep-skin retrofit (11 Dec 2026): deep-fjord layout skeleton — tall beacon header with nav inside it, left depth-rail TOC with depth markers; all 11 SVG diagrams redrawn as dark-navy fjord diagrams with compass rings; studio-reject photograph re-shot to match the field subject (same male trekker, same navy parka with fur hood and orange patch); pure static HTML, Module 3 figures unchanged.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.3** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
 - **v1.2** — Pure static HTML rebuild: every page now carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files.
