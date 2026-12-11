@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#0B2545"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF5400">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<rect x="64" y="88" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="64" y="88" width="72" height="10" fill="#FF5400"/>
+<g transform="rotate(8 304 238)"><circle cx="274" cy="228" r="34" fill="none" stroke="#8DA9C4" stroke-width="4"/><polygon points="274,194 280,228 268,228" fill="#FF5400"/><polygon points="300,228 274,222 274,234" fill="#8DA9C4"/><polygon points="248,228 274,222 274,234" fill="#8DA9C4"/><polygon points="274,254 280,228 268,228" fill="#8DA9C4"/><circle cx="274" cy="228" r="4" fill="#FF5400"/><text x="312" y="254" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#8DA9C4">NORDKAPP</text></g>
+<text x="80" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">1 · tilt (8°)</text>
+<rect x="576" y="88" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="576" y="88" width="72" height="10" fill="#FF5400"/>
+<g transform="translate(666 218) scale(1.3 1)"><circle cx="60" cy="34" r="34" fill="none" stroke="#8DA9C4" stroke-width="4"/><polygon points="60,0 66,34 54,34" fill="#FF5400"/><polygon points="86,34 60,28 60,40" fill="#8DA9C4"/><polygon points="34,34 60,28 60,40" fill="#8DA9C4"/><polygon points="60,60 66,34 54,34" fill="#8DA9C4"/><circle cx="60" cy="34" r="4" fill="#FF5400"/><text x="110" y="34" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="-1.2" font-weight="700" fill="#8DA9C4">NORDKAPP</text></g>
+<text x="592" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">2 · horizontal stretch</text>
+<rect x="1088" y="88" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="1088" y="88" width="72" height="10" fill="#FF5400"/>
+<circle cx="1298" cy="236" r="34" fill="none" stroke="#5A7290" stroke-width="4"/><polygon points="1298,202 1304,236 1292,236" fill="#FF5400"/><polygon points="1324,236 1298,230 1298,242" fill="#5A7290"/><polygon points="1272,236 1298,230 1298,242" fill="#5A7290"/><polygon points="1298,262 1304,236 1292,236" fill="#5A7290"/><circle cx="1298" cy="236" r="4" fill="#FF5400"/>
+<circle cx="1298" cy="228" r="34" fill="none" stroke="#8DA9C4" stroke-width="4"/><polygon points="1298,194 1304,228 1292,228" fill="#FF5400"/><polygon points="1324,228 1298,222 1298,234" fill="#8DA9C4"/><polygon points="1272,228 1298,222 1298,234" fill="#8DA9C4"/><polygon points="1298,254 1304,228 1292,228" fill="#8DA9C4"/><circle cx="1298" cy="228" r="4" fill="#FF5400"/>
+<text x="1336" y="254" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#8DA9C4">NORDKAPP</text>
+<text x="1104" y="430" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">3 · drop shadow</text>
+<rect x="64" y="480" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="64" y="480" width="72" height="10" fill="#FF5400"/>
+<circle cx="154" cy="630" r="30" fill="none" stroke="#8DA9C4" stroke-width="4"/><polygon points="154,600 159,630 149,630" fill="#FF5400"/><polygon points="177,630 154,625 154,635" fill="#8DA9C4"/><polygon points="131,630 154,625 154,635" fill="#8DA9C4"/><polygon points="154,653 159,630 149,630" fill="#8DA9C4"/><circle cx="154" cy="630" r="4" fill="#FF5400"/>
+<text x="209" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" letter-spacing="-1.1" font-weight="700" fill="#8DA9C4">NORDKAPP</text><text x="394" y="644" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="38" fill="#9FB4C8">Tropical</text>
+<text x="80" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">4 · next to the word “tropical”</text>
+<rect x="576" y="480" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="576" y="480" width="72" height="10" fill="#FF5400"/>
+<circle cx="660" cy="590" r="14" fill="none" stroke="#8DA9C4" stroke-width="3"/><polygon points="660,576 663,590 657,590" fill="#FF5400"/><polygon points="671,590 660,587 660,593" fill="#8DA9C4"/><polygon points="649,590 660,587 660,593" fill="#8DA9C4"/><polygon points="660,601 663,590 657,590" fill="#8DA9C4"/><circle cx="660" cy="590" r="2" fill="#FF5400"/>
+<text x="676" y="598" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#8DA9C4">ARCTIC.</text>
+<circle cx="660" cy="640" r="14" fill="none" stroke="#8DA9C4" stroke-width="3"/><polygon points="660,626 663,640 657,640" fill="#FF5400"/><polygon points="671,640 660,637 660,643" fill="#8DA9C4"/><polygon points="649,640 660,637 660,643" fill="#8DA9C4"/><polygon points="660,651 663,640 657,640" fill="#8DA9C4"/><circle cx="660" cy="640" r="2" fill="#FF5400"/>
+<text x="676" y="648" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#8DA9C4">MEASURED</text>
+<text x="646" y="700" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9FB4C8" text-anchor="start" font-weight="400">BULLET USE — PROHIBITED</text>
+<text x="592" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">5 · used as a bullet point</text>
+<rect x="1088" y="480" width="480" height="360" fill="#122E52" stroke="#8DA9C4" stroke-width="1"/>
+<rect x="1088" y="480" width="72" height="10" fill="#FF5400"/>
+<circle cx="1298" cy="620" r="34" fill="none" stroke="#FF5400" stroke-width="4"/><polygon points="1298,586 1304,620 1292,620" fill="#FF5400"/><polygon points="1324,620 1298,614 1298,626" fill="#FF5400"/><polygon points="1272,620 1298,614 1298,626" fill="#FF5400"/><polygon points="1298,646 1304,620 1292,620" fill="#FF5400"/><circle cx="1298" cy="620" r="4" fill="#FF5400"/>
+<text x="1336" y="646" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="44" letter-spacing="-1.3" font-weight="700" fill="#FF5400">NORDKAPP</text>
+<text x="1104" y="822" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#8DA9C4" text-anchor="start" font-weight="400">6 · re-coloured accent</text>
+</svg>
