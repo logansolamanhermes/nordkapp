@@ -46,6 +46,9 @@ PAGES = [
     ("07-motion-broadcast", "07", "Motion & Broadcast", "Art Direction"),
     ("08-apparel-labeling", "08", "Apparel & Labeling", "Production"),
     ("09-digital-social", "09", "Digital, Social & Co-Branding", "Production"),
+    ("10-factory-sourcing", "10", "Factory Sourcing Matrix", "Launch Package"),
+    ("11-launch-budget", "11", "Launch Budget & Financial Projection", "Launch Package"),
+    ("12-gtm-roadmap", "12", "Go-To-Market Roadmap", "Launch Package"),
 ]
 
 CFG = {

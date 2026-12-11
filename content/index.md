@@ -7,11 +7,11 @@ file: index.md
 
 This document is the system of record for the NORDKAPP® identity. It is ordered philosophy first, then the mark, then the devices that organise information, then type, colour, image, motion, and the physical object. Anything that appears below the fold of this page is a rule, not a suggestion.
 
-<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>10 SECTIONS</span></div>
+<div class="indexbar"><span>TECHNICAL DATA</span><span class="fill"></span><span>13 SECTIONS</span></div>
 
 ## SYSTEM ARCHITECTURE
 
-Nine sections, each one answerable to a single question. The tenth entry is this page, which is the index that the other nine hang from.
+Nine identity sections, each one answerable to a single question — together they are the Brand Identity & Verbal Architecture. The tenth entry is this page, which is the index that the other nine hang from. Sections 10–12 are the launch package: factory sourcing, launch budget, and the go-to-market roadmap.
 
 - **01 · Brand Mission & Behavior** — purpose, archetype, three behaviours
 - **02 · Logo & The Compass-Rose Portal** — the portal, lockup, mantra integration, misuse
@@ -22,6 +22,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 - **07 · Motion & Broadcast** — X-axis friction, Z-depth framing
 - **08 · Apparel & Labeling** — main garment, tagless, hem applications
 - **09 · Digital, Social & Co-Branding** — paid content, disclosure banners
+- **10 · Factory Sourcing Matrix** — China & Vietnam OEM/ODM, 6 verified factories
+- **11 · Launch Budget & Financial Projection** — $150,000 seed, Q1–Q4 P&L
+- **12 · Go-To-Market Roadmap** — 90-day execution checklist
 
 | § | Section | Governs |
 | --- | --- | --- |
@@ -34,6 +37,9 @@ Nine sections, each one answerable to a single question. The tenth entry is this
 | 07 | Motion & Broadcast | X-axis friction, Z-depth framing |
 | 08 | Apparel & Labeling | Main garment, tagless, hem applications |
 | 09 | Digital, Social & Co-Branding | Paid content, disclosure banners |
+| 10 | Factory Sourcing Matrix | China & Vietnam OEM/ODM factories |
+| 11 | Launch Budget & Financial Projection | Seed allocation, unit economics, Q1–Q4 P&L |
+| 12 | Go-To-Market Roadmap | 90-day launch execution |
 
 > **System architecture:** *Grid-based broadcast and apparel standards. One clear rule per image; each image labelled with its Fig number.*
 > **Mantra:** *ARCTIC.*
