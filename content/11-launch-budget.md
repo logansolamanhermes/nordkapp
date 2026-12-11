@@ -16,7 +16,7 @@ Starting seed capital **$150,000 USD**. Target retail price range **$220–$650*
 | Arctic Expedition Parka | $650 | $195 | 70.0% |
 | Marine Polar Shell | $480 | $144 | 70.0% |
 | Expedition Mid-Layer Fleece | $220 | $66 | 70.0% |
-| **Blended (mix 35%, 40%, 25%)** | **$474** | **$142** | **70.0%** |
+| **Blended (mix 35%, 40%, 25%)** | **$474.50** | **$142.35** | **70.0%** |
 
 Landed COGS includes FOB, freight and duty at current rates. Gross margins sit inside the 65–75% DTC band by design: the hero shell carries the brand, the mid-layer and accessory SKUs carry the margin.
 
@@ -31,7 +31,9 @@ Landed COGS includes FOB, freight and duty at current rates. Gross margins sit i
 | Operating buffer / contingency | $23,670 | 15.8% |
 | **Total** | **$150,000** | **100.0%** |
 
-Initial inventory is 420 units across the 3 hero SKUs at MOQ (150 × Arctic Expedition Parka, 170 × Marine Polar Shell, 100 × Expedition Mid-Layer Fleece), at blended landed COGS of $142 — $60,330 in total. Paid acquisition in Part B is the Q1 marketing spend; Q2–Q4 marketing is funded from revenue in Part C.
+Shares are rounded to one decimal (half-up); the displayed shares may total 99.9–100.1% — the dollar amounts sum exactly to $150,000.
+
+Initial inventory is 420 units across the 3 hero SKUs at MOQ (150 × Arctic Expedition Parka, 170 × Marine Polar Shell, 100 × Expedition Mid-Layer Fleece), at blended landed COGS of $142.35 — $60,330 in total. Paid acquisition in Part B is the Q1 marketing spend; Q2–Q4 marketing is funded from revenue in Part C.
 
 ## PART C — Q1–Q4 P&L & CASH
 
